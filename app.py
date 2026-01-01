@@ -2,7 +2,7 @@ from flask import Flask, render_template, request, jsonify
 from flask_cors import CORS
 import google.generativeai as genai
 
-API_KEY = "AIzaSyDGhRkZqogiV8It0jiwa-AgTsKC8GSnDc4"  
+API_KEY = "Enter_your_API_key"  
 
 app = Flask(__name__)
 CORS(app)
@@ -46,4 +46,5 @@ def summarize():
 if __name__ == '__main__':
     app.run(debug=True)
     
+
 
